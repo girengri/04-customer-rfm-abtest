@@ -1,0 +1,7 @@
+customer_id,customer_name,ultima_compra,frequency,monetary,ticket_promedio,recency_days,r_score,f_score,m_score,rfm_score,segmento
+1,Andrés García,2026-11-30,8,21957.5,2744.6875,10,4,5,5,14,VIP
+2,María López,2026-11-24,7,10858.0,1551.142857142857,16,1,2,1,4,Hibernando
+3,Carlos Ruiz,2026-11-26,7,12760.0,1822.857142857143,14,2,3,2,7,Ocasional
+4,Ana Torres,2026-11-28,7,17010.0,2430.0,12,3,4,3,10,Leal
+7,Jorge Díaz,2026-12-10,6,21048.0,3508.0,0,5,1,4,10,Nuevo / Prometedor
+8,Camila Rojas,2026-12-10,6,9752.5,1625.4166666666667,0,5,1,1,7,Nuevo / Prometedor
